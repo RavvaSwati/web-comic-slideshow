@@ -1,42 +1,92 @@
-# web-comic-slideshow
-**Interactive Comic Panel Viewer**
+# **Web Comic Slideshow**
 
-This project is a web-based comic viewer that displays a sequence of 19 story panels. Users can navigate through the panels using Next and Previous buttons, creating a smooth comic reading experience. The application is built using HTML, CSS, and JavaScript, and it focuses on providing a simple and interactive way to present visual storytelling through panel-based navigation.
+A **Web Comic Slideshow** developed using **HTML, CSS, and JavaScript** that presents comic panels in a slideshow format. The project demonstrates how web technologies can be used to display visual stories through sequential images with smooth transitions and navigation controls.
 
-**Features**
-1. Panel-Based Story Viewer
-- Displays 19 image panels representing a visual story.
-- Only one panel is visible at a time.
-- Panels are arranged inside a fixed-size viewing container.
+A slideshow is a presentation of images shown in a **prearranged sequence**, often changing automatically or through user interaction.
 
-2. Navigation Controls
-Users can move through the story using:
-- Next button → moves to the next panel
-- Previous button → moves to the previous panel
-The navigation loops automatically from:
-- Last panel → back to first panel
-- First panel → back to last panel
+This project transforms traditional comic panels into an **interactive digital comic viewer**, allowing users to navigate through scenes like slides in a presentation.
 
-3. Responsive Image Display
-- Images scale to fit the panel container.
-- Uses object-fit: contain to maintain image quality and aspect ratio.
-- Ensures sharp rendering for panel artwork.
+---
 
-4. Simple UI Design
-- Dark themed interface for better comic viewing.
-- Centered panel viewer layout.
-- Smooth panel switching using JavaScript.
+# **Features**
 
-**Technologies Used**
-- HTML5
-- CSS3
-- JavaScript
+## **Comic Slideshow Interface**
 
-**Purpose of the Project**
-This project demonstrates:
-- Basic DOM manipulation using JavaScript
-- Creating interactive navigation systems
-- Building a simple comic reader interface
-- Managing image panels dynamically
+- Comic panels displayed as sequential slides
+- Clean and simple layout for visual storytelling
+- Slide transitions between comic panels
 
-It can be used as a foundation for larger web comic platforms or digital storytelling projects.
+## **Navigation Controls**
+
+- Users can move through comic panels
+- Next and previous navigation options
+- Smooth transitions between slides
+
+## **Visual Storytelling**
+
+- Images arranged to represent comic scenes
+- Slide-based reading experience
+- Simple structure for presenting narrative content
+
+---
+
+# **Technologies Used**
+
+- **HTML5** – Structure of the slideshow webpage  
+- **CSS3** – Styling, layout, and transition effects  
+- **JavaScript** – Slide navigation and interactive functionality  
+
+Slideshows on websites are commonly built using **HTML for structure, CSS for styling and animation, and JavaScript for controlling slide transitions and navigation**. :contentReference[oaicite:1]{index=1}
+
+---
+
+# **How to Run the Project**
+
+1. Clone the repository
+
+```
+git clone https://github.com/RavvaSwati/web-comic-slideshow.git
+```
+
+2. Open the project folder.
+
+3. Run the **index.html** file in any modern web browser.
+
+---
+
+# **Project Structure**
+
+```
+web-comic-slideshow
+│
+├── index.html        # Main webpage containing slideshow
+├── style.css         # Styling for slideshow layout
+├── script.js         # JavaScript for slide functionality
+│
+└── images
+    └── comic-panels  # Images used in the comic slideshow
+```
+
+---
+
+# **Purpose of the Project**
+
+This project was developed to:
+
+- Demonstrate **image slideshow implementation using web technologies**
+- Practice **HTML, CSS, and JavaScript integration**
+- Explore **visual storytelling through web interfaces**
+- Build a **simple interactive comic viewer**
+- Showcase **frontend development skills for internship portfolios**
+
+---
+
+# **Future Improvements**
+
+- Add **automatic slide transitions**
+- Implement **keyboard navigation for slides**
+- Improve **responsive design for mobile devices**
+- Add **transition effects between panels**
+- Allow users to **pause or control slideshow speed**
+
+---
